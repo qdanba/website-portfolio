@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Database, Star, GitFork, ExternalLink, FileText, GraduationCap, Rocket } from 'lucide-react';
+import { Database, Star, GitFork, ExternalLink, FileText, GraduationCap, Rocket, BookOpen } from 'lucide-react';
 import { AreaChart, Area, ResponsiveContainer } from 'recharts';
 import projectData from '../data/projects.json';
 import { useLanguage } from '../i18n/LanguageContext';
@@ -8,7 +8,6 @@ import Pagination from './Pagination';
 
 const GITHUB_USERNAME = 'qdanba';
 
-// Tiny decorative trend line for a project card.
 function Sparkline({ values }) {
   const data = values.map((v, i) => ({ i, v }));
   return (
@@ -88,12 +87,15 @@ export default function Projects() {
         </div>
 
         {/* Projects Grid */}
-        <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
           <AnimatePresence mode="popLayout">
             {paginatedProjects.map((project) => {
               const hasRepo = Boolean(project.githubUrl);
               const hasReport = Boolean(project.reportUrl);
+              const hasDoc = Boolean(project.docUrl);
               const hasLive = Boolean(project.liveUrl);
+              const hasYoutube = Boolean(project.youtubeEmbedUrl);
+
               return (
                 <motion.div
                   key={project.id}
@@ -104,7 +106,7 @@ export default function Projects() {
                   transition={{ duration: 0.3 }}
                   className="bento-card equal-panel group"
                 >
-                  {/* Header: Icon + (repo stats OR academic badge) */}
+                  {/* Header */}
                   <div className="flex items-center justify-between mb-4">
                     <div className="text-accent">
                       <Database size={24} />
@@ -125,43 +127,58 @@ export default function Projects() {
                     )}
                   </div>
 
-                  {/* Title (links to repo when available) */}
-                  <div className="mb-4">
+                  {/* Title */}
+                  <div className="mb-3">
                     {hasRepo ? (
                       <a
                         href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-xl font-bold text-primary flex items-center gap-2 hover:text-accent transition-colors break-all"
+                        className="text-xl font-bold text-primary flex items-center gap-2 hover:text-accent transition-colors break-words"
                       >
                         {project.title}
                         <ExternalLink size={16} className="opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
                       </a>
                     ) : (
-                      <span className="text-xl font-bold text-primary flex items-center gap-2 break-all">
+                      <span className="text-xl font-bold text-primary flex items-center gap-2 break-words">
                         {project.title}
                       </span>
                     )}
                   </div>
 
-                  {/* Decorative trend sparkline (only when chart data is present) */}
+                  {/* Sparkline */}
                   {Array.isArray(project.chart) && <Sparkline values={project.chart} />}
 
-                  <p className="text-sm text-text-secondary mb-4 flex-grow leading-relaxed">
+                  {/* Description */}
+                  <p className="text-sm text-text-secondary mb-4 leading-relaxed">
                     {project.description[lang]}
                   </p>
 
+                  {/* Embedded YouTube Video */}
+                  {hasYoutube && (
+                    <div className="relative w-full aspect-video mb-4 rounded-xl overflow-hidden border border-card-border shadow-sm bg-black/5">
+                      <iframe
+                        src={project.youtubeEmbedUrl}
+                        title={project.title}
+                        className="w-full h-full"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                        loading="lazy"
+                      />
+                    </div>
+                  )}
+
                   {/* Dashboard Image Link */}
                   {project.dashboardImage && project.dashboardUrl && (
-                    <a 
+                    <a
                       href={project.dashboardUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group/dash relative w-full aspect-[16/10] mb-4 rounded-lg overflow-hidden border border-card-border shadow-sm block"
                     >
-                      <img 
-                        src={project.dashboardImage} 
-                        alt={`${project.title} Dashboard`} 
+                      <img
+                        src={project.dashboardImage}
+                        alt={`${project.title} Dashboard`}
                         className="w-full h-full object-cover transition-transform duration-300 group-hover/dash:scale-105"
                       />
                       <div className="absolute inset-0 bg-black/50 opacity-0 group-hover/dash:opacity-100 transition-opacity flex items-center justify-center">
@@ -172,39 +189,51 @@ export default function Projects() {
                     </a>
                   )}
 
-                  {/* Live web app button (shown when a deployed URL exists) */}
-                  {hasLive && (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group/btn inline-flex items-center gap-2 px-4 py-2.5 mb-4 w-fit rounded-full bg-accent text-[var(--on-accent)] font-bold text-sm shadow-sm hover:bg-[var(--accent-hover)] hover:shadow-md hover:-translate-y-0.5 transition-all"
-                    >
-                      <span className="relative flex h-2 w-2">
-                        <span className="absolute inline-flex h-full w-full rounded-full bg-current opacity-60 animate-ping"></span>
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-current"></span>
-                      </span>
-                      <Rocket size={16} /> {t.projects.liveDemo}
-                      <ExternalLink size={14} className="opacity-70 group-hover/btn:translate-x-0.5 transition-transform" />
-                    </a>
-                  )}
+                  {/* Action Links (Figma / Report / Documentation) */}
+                  {(hasLive || hasReport || hasDoc) && (
+                    <div className="flex flex-wrap items-center gap-3 mb-4">
+                      {hasLive && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group/btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent text-[var(--on-accent)] font-bold text-xs shadow-sm hover:bg-[var(--accent-hover)] hover:shadow-md hover:-translate-y-0.5 transition-all"
+                        >
+                          <Rocket size={14} /> {t.projects.liveDemo}
+                          <ExternalLink size={13} className="opacity-70 group-hover/btn:translate-x-0.5 transition-transform" />
+                        </a>
+                      )}
 
-                  {/* Report link for academic projects (shown only when a link exists) */}
-                  {!hasRepo && hasReport && (
-                    <a
-                      href={project.reportUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-sm font-medium text-accent hover:underline mb-4"
-                    >
-                      <FileText size={15} /> {t.projects.viewReport}
-                    </a>
+                      {hasReport && (
+                        <a
+                          href={project.reportUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-accent/40 text-xs font-bold text-accent hover:bg-accent/10 transition-colors"
+                        >
+                          <FileText size={14} /> {t.projects.viewReport}
+                        </a>
+                      )}
+
+                      {hasDoc && (
+                        <a
+                          href={project.docUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-card-border text-xs font-bold text-text-secondary hover:text-accent hover:border-accent transition-colors"
+                        >
+                          <BookOpen size={14} /> {lang === 'vi' ? 'Tài liệu chi tiết' : 'Full Documentation'}
+                        </a>
+                      )}
+                    </div>
                   )}
 
                   {/* Tech Stack */}
-                  <div className="mt-auto">
-                    <div className="flex items-center gap-2 mb-3">
-                      <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-text-secondary">&lt;/&gt; {t.projects.techStackLabel}</span>
+                  <div className="mt-auto pt-2">
+                    <div className="flex items-center gap-2 mb-2.5">
+                      <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-text-secondary">
+                        &lt;/&gt; {t.projects.techStackLabel}
+                      </span>
                     </div>
                     <div className="flex flex-wrap gap-2">
                       {project.techStack.map((tech, i) => (
