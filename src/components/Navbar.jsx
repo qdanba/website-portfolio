@@ -72,18 +72,9 @@ export default function Navbar({ theme, setTheme }) {
 
           {/* Logo */}
           <a href="#" className="flex-shrink-0 flex items-center gap-2 group h-full py-2.5">
-            <img
-              src={theme === 'dark' ? '/logo-dark.png' : '/logo-light.png'}
-              alt="Tri Nguyen"
-              className="h-full w-auto object-contain transition-transform duration-300 group-hover:scale-105"
-              onError={(e) => {
-                e.currentTarget.style.display = 'none';
-                e.currentTarget.nextSibling.style.display = 'flex';
-              }}
-            />
-            <div className="hidden font-display font-extrabold text-lg text-primary items-center gap-1">
+            <div className="font-display font-extrabold text-lg text-primary flex items-center gap-1 transition-transform duration-300 group-hover:scale-105">
               <span className="text-accent">&lt;</span>
-              Trí Nguyễn
+              Diễm Quỳnh
               <span className="text-accent">/&gt;</span>
             </div>
           </a>
