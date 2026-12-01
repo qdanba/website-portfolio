@@ -263,8 +263,9 @@ export const translations = {
     experience: {
       title: 'Kinh Nghiệm & Hoạt Động',
       items: [
-        {
+       {
           role: 'Thực tập sinh Marketing & Vận hành Dữ liệu (Batch 52)',
           company: 'TMA Solutions',
           period: '2026 - Tháng 11/2026',
-          keyStat: 'Dự án Integrated Healthcare Platform & Sự kiện công nghệ (Tech4Life
+          keyStat: 'Dự án Integrated Healthcare Platform & Sự kiện công nghệ (Tech4Life, Pharmedi)',
+          highlights: [
