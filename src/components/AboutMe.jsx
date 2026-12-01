@@ -87,13 +87,13 @@ export default function AboutMe() {
             transition={{ delay: 0.15, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="flex justify-center lg:justify-end"
           >
-            <div className="relative w-56 sm:w-72 lg:w-full lg:max-w-[340px]">
+            <div className="relative w-full max-w-[420px]">
               <div
                 className="absolute -inset-4 rounded-[32px] blur-3xl opacity-40 pointer-events-none"
                 style={{ background: 'var(--accent-gradient)' }}
               />
               <img
-                src="/avatar/profile.png"
+                src="/profile.jpg"
                 alt="Đặng Thị Diễm Quỳnh"
                 className="profile-frame relative w-full aspect-[4/3] object-cover border border-card-border shadow-2xl"
               />
