@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Mail, Phone, MapPin, Send, ArrowUp } from 'lucide-react';
+import { Mail, Linkedin, MapPin, Send, ArrowUp } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export function Contact() {
@@ -24,20 +24,25 @@ export function Contact() {
               </div>
               <div>
                 <p className="text-sm text-text-secondary font-medium">{t.contact.emailLabel}</p>
-                <a href="mailto:nguyenphuocbaotri.128@gmail.com" className="text-primary font-medium hover:text-accent transition-colors break-all">
-                  nguyenphuocbaotri.128@gmail.com
+                <a href="mailto:qdang1042@gmail.com" className="text-primary font-medium hover:text-accent transition-colors break-all">
+                  qdang1042@gmail.com
                 </a>
               </div>
             </div>
 
             <div className="flex items-center gap-4 p-4 bg-[var(--surface-low)] rounded-2xl border border-card-border hover:border-accent transition-colors">
               <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center text-accent">
-                <Phone size={24} />
+                <Linkedin size={24} />
               </div>
               <div>
-                <p className="text-sm text-text-secondary font-medium">{t.contact.phoneLabel}</p>
-                <a href="tel:+84938113132" className="text-primary font-medium hover:text-accent transition-colors">
-                  (+84) 938 113 132
+                <p className="text-sm text-text-secondary font-medium">{t.contact.linkedinLabel}</p>
+                <a
+                  href="https://www.linkedin.com/in/%C4%91%E1%BA%B7ng-th%E1%BB%8B-di%E1%BB%85m-qu%E1%BB%B3nh-b49688351/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary font-medium hover:text-accent transition-colors break-all"
+                >
+                  Đặng Thị Diễm Quỳnh
                 </a>
               </div>
             </div>
