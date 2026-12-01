@@ -44,8 +44,8 @@ export default function AboutMe() {
             </div>
 
             <h1 className="hero-title mb-6 break-words">
-              <span className="block text-primary">Nguyen Phuoc</span>
-              <ShinyText className="block">Bao Tri</ShinyText>
+              <span className="block text-primary">Đặng Thị</span>
+              <ShinyText className="block">Diễm Quỳnh</ShinyText>
             </h1>
 
             <p className="text-base sm:text-lg text-text-secondary mb-9 max-w-xl leading-relaxed">
@@ -57,7 +57,7 @@ export default function AboutMe() {
                 {t.about.exploreWork} <ArrowRight size={18} />
               </a>
               <a
-                href="https://github.com/trinpb04"
+                href="https://github.com/qdanba"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary"
@@ -65,7 +65,7 @@ export default function AboutMe() {
                 <GithubIcon /> {t.about.sourceCode}
               </a>
               <a
-                href="https://www.linkedin.com/in/trinpb04"
+                href="https://www.linkedin.com/in/%C4%91%E1%BA%B7ng-th%E1%BB%8B-di%E1%BB%85m-qu%E1%BB%B3nh-b49688351/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary"
@@ -94,7 +94,7 @@ export default function AboutMe() {
               />
               <img
                 src="/avatar/profile.jpg"
-                alt="Nguyen Phuoc Bao Tri"
+                alt="Đặng Thị Diễm Quỳnh"
                 className="profile-frame relative w-full aspect-[4/5] object-cover border border-card-border shadow-2xl"
               />
             </div>
