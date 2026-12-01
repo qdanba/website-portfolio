@@ -263,9 +263,117 @@ export const translations = {
     experience: {
       title: 'Kinh Nghiệm & Hoạt Động',
       items: [
-       {
+        {
           role: 'Thực tập sinh Marketing & Vận hành Dữ liệu (Batch 52)',
           company: 'TMA Solutions',
           period: '2026 - Tháng 11/2026',
           keyStat: 'Dự án Integrated Healthcare Platform & Sự kiện công nghệ (Tech4Life, Pharmedi)',
           highlights: [
+            'Tham gia nghiên cứu thị trường, phân tích đối thủ cạnh tranh và xây dựng báo cáo định vị sản phẩm cho giải pháp Integrated Healthcare Platform.',
+            'Theo dõi, tổng hợp và đánh giá chỉ số hiệu quả chiến dịch tại các triển lãm công nghệ lớn như Tech4Life và Pharmedi.',
+            'Phối hợp cùng đội ngũ phát triển sản phẩm để chuẩn hóa mẫu báo cáo và tổng hợp phản hồi người dùng thành các đề xuất cải tiến.',
+          ],
+        },
+        {
+          role: 'Học viên Trao đổi Ngắn hạn — Sản xuất Phim & Quảng cáo Sáng tạo',
+          company: 'Đại học Chulalongkorn (Bangkok, Thái Lan)',
+          period: '01/03/2026 - 07/03/2026',
+          keyStat: 'Khóa học: "Creative Advertising & Film Production: From Seeing to Thinking to Making"',
+          highlights: [
+            'Trực tiếp tham gia viết kịch bản, quay chụp thực địa và dựng hậu kỳ cho dự án video quảng cáo cuối khóa (Sawadee Bangkok).',
+            'Rèn luyện kỹ năng kể chuyện bằng hình ảnh (visual storytelling) và phối hợp nhóm đa văn hóa.',
+          ],
+        },
+      ],
+    },
+
+    dashboards: {
+      title: 'Dashboard Power BI',
+      subtitle: 'Báo cáo Business Intelligence tương tác 4 trang xây dựng trên cơ sở dữ liệu AdventureWorks2025.',
+      maskNote: 'Dữ liệu: AdventureWorks2025',
+      pageNote: 'Bấm vào ảnh dashboard để xem mã nguồn SQL, mô hình Star Schema và file .pbix trên GitHub.',
+      items: [
+        {
+          company: 'Trang 1 · AdventureWorks2025',
+          title: 'Sales Performance Overview (Tổng quan Doanh số)',
+          desc: 'Theo dõi tổng doanh thu $109.85M, 31K đơn hàng, 19K khách hàng và giá trị đơn trung bình $3.49K — trực quan hóa xu hướng giai đoạn FY2022–FY2025, cơ cấu ngành hàng ($95M từ Bikes) và Top 5 khu vực.',
+          tags: ['Power BI', 'DAX', 'KPI Tracking'],
+          url: 'https://github.com/qdanba/Sales-Performance-BI-Dashboard',
+        },
+        {
+          company: 'Trang 2 · AdventureWorks2025',
+          title: 'Product Performance Analysis (Hiệu suất Sản phẩm)',
+          desc: 'Đánh giá 266 sản phẩm phát sinh doanh số với tổng sản lượng 275K đơn vị và giá bán trung bình $399.57, xác định các dòng sản phẩm chủ lực dẫn đầu bởi Mountain-200.',
+          tags: ['Product Mix', 'DAX', 'SQL Views'],
+          url: 'https://github.com/qdanba/Sales-Performance-BI-Dashboard',
+        },
+        {
+          company: 'Trang 3 · AdventureWorks2025',
+          title: 'Customer Analysis (Phân tích Khách hàng)',
+          desc: 'So sánh tỷ trọng doanh thu giữa nhóm Cửa hàng B2B ($80.49M — 73.27%) và Cá nhân ($29.36M — 26.73%), đo lường doanh thu bình quân $5.75K/khách hàng và Top 10 khách hàng lớn nhất.',
+          tags: ['Phân khúc KH', 'Customer Value', 'Star Schema'],
+          url: 'https://github.com/qdanba/Sales-Performance-BI-Dashboard',
+        },
+        {
+          company: 'Trang 4 · AdventureWorks2025',
+          title: 'Territory Analysis (Phân tích Khu vực Địa lý)',
+          desc: 'Phân rã doanh thu theo vùng lãnh thổ gồm Bắc Mỹ (chiếm 72.24%, dẫn đầu là US Southwest với $24.18M), Châu Âu và Thái Bình Dương kèm bảng ma trận chi tiết.',
+          tags: ['Geographic BI', 'Drill-down', 'Power BI'],
+          url: 'https://github.com/qdanba/Sales-Performance-BI-Dashboard',
+        },
+      ],
+    },
+
+    projects: {
+      title: 'Dự Án Tiêu Biểu',
+      all: 'Tất cả',
+      techStackLabel: 'CÔNG CỤ & PHƯƠNG PHÁP',
+      viewReport: 'Tài liệu & Báo cáo',
+      liveDemo: 'Mở Prototype / Link',
+      academicBadge: 'Dự án Cá nhân / Nhóm',
+      githubTitle: 'Hoạt động GitHub',
+      githubSub: 'Biểu đồ đóng góp (qdanba)',
+      categories: {
+        'business-intelligence': 'Business Intelligence',
+        'business-analysis': 'Kinh doanh & Marketing',
+        'product-design': 'Tư duy Thiết kế & UX',
+        'creative-media': 'Sáng tạo & Truyền thông',
+      },
+    },
+
+    pagination: {
+      prev: 'Trang trước',
+      next: 'Trang sau',
+      itemsPerPage: 'Hiển thị',
+      of: 'trên',
+    },
+
+    certifications: {
+      title: 'Chứng Chỉ & Năng Lực',
+      skillsAcquired: 'Kỹ năng đạt được:',
+      issued: 'Cấp ngày',
+      grade: 'Kết quả',
+      verify: 'Xác minh chứng chỉ',
+      all: 'Tất cả',
+      categories: {
+        'data-analysis': 'Dữ liệu & Excel',
+        'language': 'Ngoại ngữ',
+      },
+    },
+
+    contact: {
+      title: 'Kết Nối Với Tôi',
+      subtitle: 'Sẵn sàng cho các cơ hội vị trí Business Analyst, Data Analyst và BI tại TP. Hồ Chí Minh.',
+      emailLabel: 'Email',
+      linkedinLabel: 'LinkedIn',
+      locationLabel: 'Địa điểm',
+      locationValue: 'TP. Hồ Chí Minh, Việt Nam',
+    },
+
+    footer: {
+      rights: 'Bảo lưu mọi quyền.',
+    },
+  },
+};
+
+export default translations;
