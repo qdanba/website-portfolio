@@ -93,9 +93,9 @@ export default function AboutMe() {
                 style={{ background: 'var(--accent-gradient)' }}
               />
               <img
-                src="/avatar/profile.jpg"
+                src="/avatar/profile.png"
                 alt="Đặng Thị Diễm Quỳnh"
-                className="profile-frame relative w-full aspect-[4/5] object-cover border border-card-border shadow-2xl"
+                className="profile-frame relative w-full aspect-[4/3] object-cover border border-card-border shadow-2xl"
               />
             </div>
           </motion.div>
