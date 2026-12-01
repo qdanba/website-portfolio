@@ -6,7 +6,7 @@ import projectData from '../data/projects.json';
 import { useLanguage } from '../i18n/LanguageContext';
 import Pagination from './Pagination';
 
-const GITHUB_USERNAME = 'trinpb04';
+const GITHUB_USERNAME = 'qdanba';
 
 // Tiny decorative trend line for a project card.
 function Sparkline({ values }) {
@@ -45,10 +45,9 @@ export default function Projects() {
 
   const handleCategoryChange = (key) => {
     setActiveCategory(key);
-    setCurrentPage(1); // Reset to page 1 on category change
+    setCurrentPage(1);
   };
 
-  // Unique category keys, with a leading "All".
   const categoryKeys = ['All', ...new Set(projectData.map((p) => p.categoryKey))];
 
   const filteredProjects = activeCategory === 'All'
@@ -254,7 +253,7 @@ export default function Projects() {
           <p className="text-xs text-text-secondary font-mono mb-4">@{GITHUB_USERNAME} — {t.projects.githubSub}</p>
           <div className="overflow-x-auto">
             <img
-              src={`https://ghchart.rshah.org/00D27F/${GITHUB_USERNAME}`}
+              src={`https://ghchart.rshah.org/AA7639/${GITHUB_USERNAME}`}
               alt={`${GITHUB_USERNAME} GitHub contribution graph`}
               className="min-w-[640px] w-full"
               loading="lazy"
