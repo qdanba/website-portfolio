@@ -1,9 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400..700&display=swap');
 @import "tailwindcss";
 
-/* ------------------------------------------------------------------ */
-/*  Tailwind v4 theme bridge — maps CSS variables to utility classes   */
-/* ------------------------------------------------------------------ */
 @theme {
   --color-bg: var(--background);
   --color-card: var(--card);
@@ -23,79 +20,79 @@
 }
 
 /* ------------------------------------------------------------------ */
-/*  LIGHT — Warm Cream & House Green                                   */
+/*  LIGHT — Warm Cream & Roasted Caramel Brown                         */
 /* ------------------------------------------------------------------ */
 :root {
-  --background: #F4F2EC;          /* Soft warm cream canvas */
-  --surface-low: #E8E5DD;         /* Cream well */
-  --card: #FFFFFF;                /* Pure white card surface */
-  --surface-high: #F8F7F4;        /* Active card surface */
-  --card-border: rgba(0, 98, 65, 0.22);
-  --text-primary: #0B221A;        /* Ultra-deep evergreen */
-  --text-secondary: #26443B;      /* Deep slate evergreen */
-  --accent: #006241;              /* House green */
-  --accent-hover: #004D33;
-  --accent-glow: rgba(0, 98, 65, 0.16);
-  --on-accent: #FFFFFF;
-  --secondary: #9E6B00;           /* Deep roasted gold */
+  --background: #FBF7F0;          /* Kem sữa ấm dịu mắt */
+  --surface-low: #F5E6D3;         /* Kem đào nhạt cho vùng phụ */
+  --card: #FFFFFF;                /* Nền thẻ trắng sáng nổi bật */
+  --surface-high: #FFD8AA;        /* Kem đào nhấn khi hover/active */
+  --card-border: rgba(170, 118, 57, 0.28);
+  --text-primary: #552E00;        /* Nâu Espresso đậm độ tương phản cao */
+  --text-secondary: #7A4B18;      /* Nâu hạt dẻ cho mô tả phụ */
+  --accent: #804F15;              /* Nâu hổ phách chủ đạo */
+  --accent-hover: #552E00;
+  --accent-glow: rgba(170, 118, 57, 0.18);
+  --on-accent: #FFF9F2;
+  --secondary: #2B5B6C;           /* Xanh cổ vịt trầm cân bằng độ ấm */
 
-  --grid-dot: rgba(0, 98, 65, 0.10);
-  --glass-bg: rgba(255, 255, 255, 0.95);
+  --grid-dot: rgba(170, 118, 57, 0.14);
+  --glass-bg: rgba(255, 253, 249, 0.92);
   --glass-bg-hover: #FFFFFF;
-  --glass-border: rgba(0, 98, 65, 0.22);
-  --card-shadow: 0 8px 24px rgba(0, 98, 65, 0.08);
-  --card-shadow-hover: 0 15px 35px rgba(0, 98, 65, 0.12), 0 0 15px rgba(0, 98, 65, 0.08);
+  --glass-border: rgba(170, 118, 57, 0.25);
+  --card-shadow: 0 8px 24px rgba(85, 46, 0, 0.06);
+  --card-shadow-hover: 0 15px 35px rgba(128, 79, 21, 0.14), 0 0 15px rgba(212, 164, 106, 0.16);
 
-  --tag-bg: rgba(0, 98, 65, 0.08);
-  --tag-border: rgba(0, 98, 65, 0.20);
+  --tag-bg: rgba(255, 216, 170, 0.45);
+  --tag-border: rgba(170, 118, 57, 0.32);
 
-  --accent-gradient: linear-gradient(100deg, #006241 0%, #087A55 48%, #9E6B00 100%);
-  --accent-gradient-soft: linear-gradient(100deg, rgba(0, 98, 65, 0.12), rgba(158, 107, 0, 0.12));
-  --on-accent-gradient: #FFFFFF;
-  --accent-gradient-shadow: 0 8px 22px rgba(0, 98, 65, 0.14), 0 4px 14px rgba(158, 107, 0, 0.10);
+  --accent-gradient: linear-gradient(100deg, #804F15 0%, #AA7639 52%, #2B5B6C 100%);
+  --accent-gradient-soft: linear-gradient(100deg, rgba(255, 216, 170, 0.45), rgba(43, 91, 108, 0.10));
+  --on-accent-gradient: #FFF9F2;
+  --accent-gradient-shadow: 0 8px 22px rgba(128, 79, 21, 0.18), 0 4px 14px rgba(43, 91, 108, 0.12);
 
-  --blob-1: rgba(0, 98, 65, 0.10);
-  --blob-2: rgba(184, 134, 11, 0.10);
+  --blob-1: rgba(255, 216, 170, 0.45);
+  --blob-2: rgba(212, 164, 106, 0.25);
 }
 
 /* ------------------------------------------------------------------ */
-/*  DARK — Espresso & Emerald                                          */
+/*  DARK — Deep Espresso & Warm Gold Cream                             */
 /* ------------------------------------------------------------------ */
 .dark {
-  --background: #0B1512;          /* Deep obsidian espresso canvas */
-  --surface-low: #11221D;         /* Dark well */
-  --card: #172E27;                /* Card surface */
-  --surface-high: #1E3B32;        /* Active card surface */
-  --card-border: rgba(0, 210, 127, 0.22);
-  --text-primary: #F1F8F6;
-  --text-secondary: #A3C2B7;
-  --accent: #00D27F;              /* Vibrant emerald */
-  --accent-hover: #00EA8D;
-  --accent-glow: rgba(0, 210, 127, 0.22);
-  --on-accent: #041C12;
-  --secondary: #E2B857;           /* Warm caramel gold */
+  --background: #1A1006;          /* Nâu cà phê rang đậm */
+  --surface-low: #24170A;
+  --card: #2E1E0E;
+  --surface-high: #3B2713;
+  --card-border: rgba(212, 164, 106, 0.24);
+  --text-primary: #FFF4E6;        /* Trắng kem ấm */
+  --text-secondary: #D9C3A9;      /* Be nhạt */
+  --accent: #D4A46A;              /* Vàng nâu caramel sáng */
+  --accent-hover: #FFD8AA;
+  --accent-glow: rgba(212, 164, 106, 0.22);
+  --on-accent: #1A1006;
+  --secondary: #68A6B8;           /* Xanh cổ vịt sáng cho nền tối */
 
-  --grid-dot: rgba(0, 210, 127, 0.12);
-  --glass-bg: rgba(23, 46, 39, 0.75);
-  --glass-bg-hover: rgba(30, 59, 50, 0.9);
-  --glass-border: rgba(0, 210, 127, 0.22);
-  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
-  --card-shadow-hover: 0 20px 40px rgba(0, 210, 127, 0.20), 0 0 20px rgba(0, 210, 127, 0.15);
+  --grid-dot: rgba(212, 164, 106, 0.12);
+  --glass-bg: rgba(46, 30, 14, 0.80);
+  --glass-bg-hover: rgba(59, 39, 19, 0.92);
+  --glass-border: rgba(212, 164, 106, 0.25);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --card-shadow-hover: 0 20px 40px rgba(212, 164, 106, 0.18), 0 0 20px rgba(255, 216, 170, 0.12);
 
-  --tag-bg: rgba(0, 210, 127, 0.12);
-  --tag-border: rgba(0, 210, 127, 0.30);
+  --tag-bg: rgba(212, 164, 106, 0.15);
+  --tag-border: rgba(212, 164, 106, 0.32);
 
-  --accent-gradient: linear-gradient(100deg, #00D27F 0%, #45D68F 48%, #E2B857 100%);
-  --accent-gradient-soft: linear-gradient(100deg, rgba(0, 210, 127, 0.18), rgba(226, 184, 87, 0.18));
-  --on-accent-gradient: #071B13;
-  --accent-gradient-shadow: 0 8px 24px rgba(0, 210, 127, 0.18), 0 4px 16px rgba(226, 184, 87, 0.12);
+  --accent-gradient: linear-gradient(100deg, #D4A46A 0%, #FFD8AA 50%, #68A6B8 100%);
+  --accent-gradient-soft: linear-gradient(100deg, rgba(212, 164, 106, 0.18), rgba(104, 166, 184, 0.16));
+  --on-accent-gradient: #1A1006;
+  --accent-gradient-shadow: 0 8px 24px rgba(212, 164, 106, 0.22), 0 4px 16px rgba(104, 166, 184, 0.14);
 
-  --blob-1: rgba(0, 210, 127, 0.14);
-  --blob-2: rgba(226, 184, 87, 0.12);
+  --blob-1: rgba(170, 118, 57, 0.18);
+  --blob-2: rgba(43, 91, 108, 0.16);
 }
 
 /* ------------------------------------------------------------------ */
-/*  Base                                                               */
+/*  Base & Layout Utilities (Giữ nguyên cấu trúc chuẩn của mẫu)        */
 /* ------------------------------------------------------------------ */
 html, body {
   -webkit-text-size-adjust: 100%;
@@ -108,7 +105,6 @@ body {
   font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   line-height: 1.6;
   overflow-x: hidden;
-  /* Geometric data-grid overlay */
   background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
   background-size: 36px 36px;
   transition: background-color 0.45s ease, color 0.35s ease;
@@ -126,9 +122,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   outline-offset: 3px;
 }
 
-/* ------------------------------------------------------------------ */
-/*  Ambient background blobs (replaces the 3D galaxy canvas)           */
-/* ------------------------------------------------------------------ */
 .bg-blobs {
   position: fixed;
   inset: 0;
@@ -156,9 +149,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   background: radial-gradient(circle, var(--blob-2) 0%, transparent 70%);
 }
 
-/* ------------------------------------------------------------------ */
-/*  Card / panel frame — the site-wide "khung"                         */
-/* ------------------------------------------------------------------ */
 .bento-card {
   position: relative;
   background: var(--glass-bg);
@@ -178,7 +168,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   box-shadow: var(--card-shadow-hover);
 }
 
-/* Spotlight glow that follows the cursor (driven by CardGlow.jsx) */
 .bento-card::before {
   content: "";
   position: absolute;
@@ -194,7 +183,6 @@ section[id] { scroll-margin-top: 5.5rem; }
 .bento-card > *:not(.absolute) { position: relative; z-index: 1; }
 .bento-card > .absolute { z-index: 1; }
 
-/* Equal-height panels inside a grid */
 .equal-panel {
   display: flex;
   flex-direction: column;
@@ -203,9 +191,6 @@ section[id] { scroll-margin-top: 5.5rem; }
 }
 .card-grid { align-items: stretch; }
 
-/* ------------------------------------------------------------------ */
-/*  Section headings                                                   */
-/* ------------------------------------------------------------------ */
 .section-title {
   font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(2rem, 4.5vw, 3rem);
@@ -239,9 +224,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   font-size: clamp(2.25rem, 6vw, 4rem);
 }
 
-/* ------------------------------------------------------------------ */
-/*  Pill buttons                                                       */
-/* ------------------------------------------------------------------ */
 .btn-primary {
   background: var(--accent);
   color: var(--on-accent);
@@ -295,9 +277,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   box-shadow: 0 8px 25px var(--accent-glow);
 }
 
-/* ------------------------------------------------------------------ */
-/*  Tags / chips                                                       */
-/* ------------------------------------------------------------------ */
 .tag {
   background: var(--tag-bg);
   color: var(--accent);
@@ -329,9 +308,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   border-color: color-mix(in srgb, var(--secondary) 32%, transparent);
 }
 
-/* ------------------------------------------------------------------ */
-/*  Filter pills (Projects / Certifications slicers)                   */
-/* ------------------------------------------------------------------ */
 .filter-pill {
   position: relative;
   isolation: isolate;
@@ -406,9 +382,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   color: var(--on-accent-gradient);
 }
 
-/* ------------------------------------------------------------------ */
-/*  Status badge with pulsing dot                                      */
-/* ------------------------------------------------------------------ */
 .status-badge {
   display: inline-flex;
   align-items: center;
@@ -447,9 +420,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   100% { transform: scale(2.2); opacity: 0; }
 }
 
-/* ------------------------------------------------------------------ */
-/*  Top scroll-progress bar                                            */
-/* ------------------------------------------------------------------ */
 .scroll-progress-bar {
   position: fixed;
   top: 0;
@@ -460,9 +430,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   transition: width 0.1s ease-out;
 }
 
-/* ------------------------------------------------------------------ */
-/*  Shiny text                                                         */
-/* ------------------------------------------------------------------ */
 .shiny-text {
   background: linear-gradient(120deg, var(--accent) 40%, var(--secondary) 50%, var(--accent) 60%);
   background-size: 200% 100%;
@@ -473,9 +440,6 @@ section[id] { scroll-margin-top: 5.5rem; }
 }
 @keyframes shiny { to { background-position: -200% 0; } }
 
-/* ------------------------------------------------------------------ */
-/*  Logo loop                                                          */
-/* ------------------------------------------------------------------ */
 .logo-loop-track { animation: logo-scroll 32s linear infinite; }
 .logo-loop-mask:hover .logo-loop-track { animation-play-state: paused; }
 .logo-loop-item { filter: grayscale(1); opacity: .55; transition: filter .3s, opacity .3s; }
@@ -486,16 +450,12 @@ section[id] { scroll-margin-top: 5.5rem; }
 }
 @keyframes logo-scroll { to { transform: translateX(-50%); } }
 
-/* ------------------------------------------------------------------ */
-/*  Entrance animation                                                 */
-/* ------------------------------------------------------------------ */
 @keyframes kineticFade {
   from { opacity: 0; transform: translateY(30px); filter: blur(10px); }
   to   { opacity: 1; transform: translateY(0);    filter: blur(0); }
 }
 .animate-fade-in { animation: kineticFade 1s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 
-/* Profile image */
 .profile-frame {
   border-radius: 24px;
   transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
@@ -505,9 +465,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   box-shadow: 0 15px 40px var(--accent-glow);
 }
 
-/* ------------------------------------------------------------------ */
-/*  Scrollbar polish                                                   */
-/* ------------------------------------------------------------------ */
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-track { background: var(--surface-low); }
 ::-webkit-scrollbar-thumb {
@@ -519,9 +476,6 @@ section[id] { scroll-margin-top: 5.5rem; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
-/* ------------------------------------------------------------------ */
-/*  Responsive                                                         */
-/* ------------------------------------------------------------------ */
 @media (max-width: 768px) {
   .bento-card { padding: 1.25rem; border-radius: 16px; }
   .bento-card:hover { transform: none; }
