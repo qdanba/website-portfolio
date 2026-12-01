@@ -1,247 +1,78 @@
 [
   {
-    "id": "xom-ecommerce",
-    "title": "xom-ecommerce-data-pipeline",
-    "categoryKey": "data-engineering",
+    "id": "sales-performance-bi",
+    "title": "Sales-Performance-BI-Dashboard",
+    "categoryKey": "business-intelligence",
     "description": {
-      "en": "An automated ELT data pipeline for the Xom E-commerce store. Extracts data from SQL Server using dlt, loads it into Snowflake, and transforms it using dbt (star schema, 10 tests, shared dimensions). Orchestrated by Airflow to run daily at 9 AM VN time. The final clean data powers 3 interactive Power BI dashboards (Import mode).",
-      "vi": "Pipeline dữ liệu ELT tự động cho cửa hàng Xom E-commerce. Trích xuất dữ liệu từ SQL Server bằng dlt, tải vào Snowflake và transform bằng dbt (star schema, 10 tests, dùng chung dimension). Điều phối bởi Airflow chạy tự động mỗi ngày lúc 9h sáng (VN). Dữ liệu sạch cuối cùng được trực quan hóa qua 3 dashboard Power BI (Import mode)."
-    },
-    "stars": 0,
-    "forks": 0,
-    "githubUrl": "https://github.com/trinpb04/xom-ecommerce-data-pipeline",
-    "dashboardUrl": "https://app.powerbi.com/view?r=eyJrIjoiOTAwYjNmMjYtZjRmNS00Y2I0LTgxMjYtZjYxYjNkNzhmZWRkIiwidCI6IjM3MGZiM2I4LTMzMDYtNDg5MC05MDYzLWNjMDhiZTc4ODI1NyIsImMiOjEwfQ%3D%3D",
-    "dashboardImage": "/dashboards/xom-ecommerce-project.png",
-    "reportUrl": "",
-    "techStack": [
-      { "name": "Airflow", "color": "text-purple-500", "bg": "bg-purple-500/10" },
-      { "name": "dlt", "color": "text-green-500", "bg": "bg-green-500/10" },
-      { "name": "Snowflake", "color": "text-blue-400", "bg": "bg-blue-400/10" },
-      { "name": "dbt", "color": "text-yellow-500", "bg": "bg-yellow-500/10" },
-      { "name": "Power BI", "color": "text-yellow-400", "bg": "bg-yellow-400/10" }
-    ]
-  },
-  {
-    "id": "proj-dbt-dag",
-    "title": "dbt-dag",
-    "categoryKey": "data-engineering",
-    "description": {
-      "en": "My first end-to-end data engineering project: an ELT pipeline that orchestrates dbt models on Snowflake through Apache Airflow using astronomer-cosmos. Each dbt model becomes a native Airflow task with dependencies auto-derived from ref()/source(), fully containerized with Docker and the Astro CLI.",
-      "vi": "Dự án data engineering end-to-end đầu tiên của mình: pipeline ELT điều phối các dbt model trên Snowflake qua Apache Airflow bằng astronomer-cosmos. Mỗi dbt model trở thành một Airflow task với quan hệ phụ thuộc tự sinh từ ref()/source(), đóng gói hoàn toàn bằng Docker và Astro CLI."
-    },
-    "stars": 0,
-    "forks": 0,
-    "githubUrl": "https://github.com/trinpb04/dbt-dag",
-    "dashboardUrl": "https://app.powerbi.com/view?r=eyJrIjoiNDQ3ZWEzN2QtYjA4ZC00NWVkLTg4NjMtMThlNWRiOWU2N2I3IiwidCI6IjM3MGZiM2I4LTMzMDYtNDg5MC05MDYzLWNjMDhiZTc4ODI1NyIsImMiOjEwfQ%3D%3D&embedImagePlaceholder=true",
-    "dashboardImage": "/dashboards/dbt-dag-dashboard.png",
-    "reportUrl": "",
-    "techStack": [
-      { "name": "Airflow", "color": "text-blue-400", "bg": "bg-blue-400/10" },
-      { "name": "dbt", "color": "text-yellow-400", "bg": "bg-yellow-400/10" },
-      { "name": "Snowflake", "color": "text-blue-500", "bg": "bg-blue-500/10" },
-      { "name": "Cosmos", "color": "text-purple-400", "bg": "bg-purple-400/10" },
-      { "name": "Docker", "color": "text-blue-400", "bg": "bg-blue-400/10" }
-    ]
-  },
-  {
-    "id": "proj-academy",
-    "title": "data-analyst-academy",
-    "categoryKey": "learning-platform",
-    "description": {
-      "en": "An interactive, encyclopedia-style learning platform for Data Analytics. Visualizes interconnected topics (SQL, Python, Statistics, Power BI, Business Acumen) as a physics-based force-directed knowledge graph — pan, zoom and click nodes to explore. Built as an installable PWA with dual light/dark themes.",
-      "vi": "Nền tảng học Data Analytics tương tác dạng bách khoa. Trực quan hóa các chủ đề liên kết (SQL, Python, Thống kê, Power BI, Business Acumen) bằng force-directed knowledge graph dựa trên vật lý — kéo, zoom, click vào node để khám phá. Xây dựng dưới dạng PWA cài đặt được, hỗ trợ giao diện sáng/tối."
+      "en": "Analyzed $109.85M in sales across 31K orders and 19K customers using AdventureWorks2025. Built SQL views in SSMS, validated table relationships in a Star Schema model, and created a 4-page Power BI dashboard (Sales Overview, Product Performance, Customer Analysis, Territory Analysis).",
+      "vi": "Phân tích $109.85M doanh thu từ 31K đơn hàng và 19K khách hàng trên bộ dữ liệu AdventureWorks2025. Viết SQL views trên SSMS, kiểm định mô hình Star Schema và thiết kế dashboard Power BI 4 trang (Tổng quan doanh số, Hiệu suất sản phẩm, Phân tích khách hàng, Phân tích khu vực)."
     },
     "stars": 1,
     "forks": 0,
-    "githubUrl": "https://github.com/trinpb04/data-analyst-academy",
-    "liveUrl": "https://trinpb04.github.io/data-analyst-academy/",
-    "reportUrl": "",
+    "githubUrl": "https://github.com/qdanba/Sales-Performance-BI-Dashboard",
+    "reportUrl": "https://drive.google.com/file/d/1f6_ZstAc9B12gWUz13Vlgos2VhrKt86g/view?usp=sharing",
+    "docUrl": "https://docs.google.com/document/d/186CdBDYySfs4ELAxuMVtfvvjf1ee45jg/edit?usp=drive_link&ouid=111845553136934488563&rtpof=true&sd=true",
     "techStack": [
-      {
-        "name": "React",
-        "color": "text-blue-400",
-        "bg": "bg-blue-400/10"
-      },
-      {
-        "name": "Vite",
-        "color": "text-purple-400",
-        "bg": "bg-purple-400/10"
-      },
-      {
-        "name": "D3 Force Graph",
-        "color": "text-yellow-400",
-        "bg": "bg-yellow-400/10"
-      },
-      {
-        "name": "PWA",
-        "color": "text-green-500",
-        "bg": "bg-green-500/10"
-      }
+      { "name": "SQL Server & SSMS", "color": "text-stone-800", "bg": "bg-stone-800/10" },
+      { "name": "Power BI", "color": "text-amber-800", "bg": "bg-amber-800/10" },
+      { "name": "DAX", "color": "text-teal-800", "bg": "bg-teal-800/10" },
+      { "name": "Star Schema", "color": "text-emerald-800", "bg": "bg-emerald-800/10" }
     ]
   },
   {
-    "id": "proj-1",
-    "title": "agentic-stock-reporter",
-    "categoryKey": "ai-agent",
+    "id": "the-loop-design-thinking",
+    "title": "The LOOP — Circular Fashion App Prototype",
+    "categoryKey": "product-design",
     "description": {
-      "en": "An agentic system to report and analyze stock market data.",
-      "vi": "Hệ thống agentic tự động lập báo cáo và phân tích dữ liệu thị trường chứng khoán."
-    },
-    "stars": 1,
-    "forks": 0,
-    "githubUrl": "https://github.com/trinpb04/agentic-stock-reporter",
-    "reportUrl": "",
-    "techStack": [
-      {
-        "name": "Python",
-        "color": "text-blue-500",
-        "bg": "bg-blue-500/10"
-      }
-    ]
-  },
-  {
-    "id": "proj-2",
-    "title": "get-shopee-price",
-    "categoryKey": "data-crawling",
-    "description": {
-      "en": "A script to extract and monitor product prices from Shopee.",
-      "vi": "Script trích xuất và theo dõi biến động giá sản phẩm trên Shopee."
-    },
-    "stars": 1,
-    "forks": 0,
-    "githubUrl": "https://github.com/trinpb04/get-shopee-price",
-    "reportUrl": "",
-    "techStack": [
-      {
-        "name": "Python",
-        "color": "text-blue-500",
-        "bg": "bg-blue-500/10"
-      }
-    ]
-  },
-  {
-    "id": "proj-3",
-    "title": "cmc-historical-scraper",
-    "categoryKey": "data-crawling",
-    "description": {
-      "en": "A tool to scrape historical cryptocurrency data from CoinMarketCap.",
-      "vi": "Công cụ thu thập dữ liệu lịch sử tiền mã hóa từ CoinMarketCap."
-    },
-    "stars": 1,
-    "forks": 0,
-    "githubUrl": "https://github.com/trinpb04/cmc-historical-scraper",
-    "reportUrl": "",
-    "techStack": [
-      {
-        "name": "Python",
-        "color": "text-blue-500",
-        "bg": "bg-blue-500/10"
-      }
-    ]
-  },
-  {
-    "id": "proj-4",
-    "title": "imexpharm-valuation-model",
-    "categoryKey": "financial-analysis",
-    "description": {
-      "en": "In-depth financial analysis estimating future growth potential using Advanced Excel and the Discounted Cash Flow (DCF) method under multiple market scenarios.",
-      "vi": "Phân tích tài chính chuyên sâu, ước lượng tiềm năng tăng trưởng bằng Excel nâng cao và phương pháp Chiết khấu Dòng tiền (DCF) theo nhiều kịch bản thị trường."
+      "en": "Final Design Thinking project addressing Gen Z's psychological barriers to second-hand fashion in Vietnam. Designed an e-commerce & rental app featuring intermediary authentication and deep sanitization, backed by in-depth interviews coded in NVIVO and a full UI prototype in Figma.",
+      "vi": "Dự án cuối kỳ môn Tư duy Thiết kế nhằm xóa bỏ rào cản tâm lý của Gen Z với thời trang second-hand tại Việt Nam. Xây dựng giải pháp ứng dụng mua/thuê tích hợp Kiểm định trung gian và Xử lý vệ sinh chuyên sâu, mã hóa phỏng vấn sâu bằng NVIVO và thiết kế Prototype trên Figma."
     },
     "stars": 0,
     "forks": 0,
     "githubUrl": "",
-    "reportUrl": "",
-    "chart": [
-      10,
-      12,
-      11,
-      14,
-      16,
-      19,
-      23,
-      28
-    ],
+    "liveUrl": "https://www.figma.com/design/ACQEBQMH3eeKmJ2MheHfFP/LOOP?node-id=0-1&p=f",
     "techStack": [
-      {
-        "name": "Excel",
-        "color": "text-green-500",
-        "bg": "bg-green-500/10"
-      },
-      {
-        "name": "Financial Modeling",
-        "color": "text-blue-400",
-        "bg": "bg-blue-400/10"
-      }
+      { "name": "Design Thinking", "color": "text-amber-800", "bg": "bg-amber-800/10" },
+      { "name": "Figma Prototype", "color": "text-teal-800", "bg": "bg-teal-800/10" },
+      { "name": "NVIVO", "color": "text-emerald-800", "bg": "bg-emerald-800/10" },
+      { "name": "User Research", "color": "text-stone-800", "bg": "bg-stone-800/10" }
     ]
   },
   {
-    "id": "proj-5",
-    "title": "determinants-of-banking-profitability",
-    "categoryKey": "econometrics",
+    "id": "gigo-smoothie-bowl",
+    "title": "GIGO Smoothie Bowl — Circular F&B Business Model",
+    "categoryKey": "business-analysis",
     "description": {
-      "en": "Analyzed the impact of internal and macroeconomic factors on bank profitability (ROA) using FGLS regression on a quarterly 15-year dataset of 27 commercial banks in Vietnam.",
-      "vi": "Phân tích tác động của các yếu tố nội tại và vĩ mô lên khả năng sinh lời (ROA) của ngân hàng bằng hồi quy FGLS trên bộ dữ liệu quý 15 năm của 27 NHTM Việt Nam."
+      "en": "Circular F&B kiosk and delivery concept sourcing aesthetically imperfect yet fresh farm fruits to cut food waste and optimize COGS. Applied Lean Canvas, STP, PESTEL, Customer Journey Mapping, Excel financial feasibility modeling, Canva branding, and commercial video storytelling.",
+      "vi": "Mô hình chuỗi kiosk và đặt sinh tố tuần hoàn thu mua nông sản có 'ngoại hình không hoàn hảo' từ trang trại để giảm lãng phí thực phẩm và tối ưu giá vốn. Ứng dụng Lean Canvas, STP, PESTEL, Bản đồ hành trình khách hàng, phân tích tài chính khả thi bằng Excel và sản xuất video quảng cáo."
     },
     "stars": 0,
     "forks": 0,
     "githubUrl": "",
-    "reportUrl": "",
-    "chart": [
-      14,
-      12,
-      15,
-      13,
-      16,
-      15,
-      18,
-      17
-    ],
+    "youtubeEmbedUrl": "https://www.youtube.com/embed/sfQTG6S4osA",
     "techStack": [
-      {
-        "name": "Python",
-        "color": "text-yellow-400",
-        "bg": "bg-yellow-400/10"
-      },
-      {
-        "name": "Statsmodels",
-        "color": "text-blue-500",
-        "bg": "bg-blue-500/10"
-      }
+      { "name": "Lean Canvas", "color": "text-amber-800", "bg": "bg-amber-800/10" },
+      { "name": "STP & PESTEL", "color": "text-teal-800", "bg": "bg-teal-800/10" },
+      { "name": "Excel Finance", "color": "text-emerald-800", "bg": "bg-emerald-800/10" },
+      { "name": "Canva", "color": "text-stone-800", "bg": "bg-stone-800/10" }
     ]
   },
   {
-    "id": "proj-6",
-    "title": "macro-variables-gdp-per-capita",
-    "categoryKey": "econometrics",
+    "id": "sawadee-bangkok-film",
+    "title": "Sawadee Bangkok — Creative Commercial Production",
+    "categoryKey": "creative-media",
     "description": {
-      "en": "Analyzed the long-term impact of key macroeconomic variables on Australia's GDP per capita using econometric modeling and time-series data.",
-      "vi": "Phân tích tác động dài hạn của các biến vĩ mô trọng yếu lên GDP bình quân đầu người của Úc bằng mô hình kinh tế lượng và dữ liệu chuỗi thời gian."
+      "en": "Final capstone commercial video produced during the short-term exchange program 'Creative Advertising & Film Production: From Seeing to Thinking to Making' at Chulalongkorn University (Bangkok, Thailand). Contributed to scriptwriting, on-site filming, and post-production editing.",
+      "vi": "Video quảng cáo cuối khóa trong chương trình trao đổi ngắn hạn 'Creative Advertising & Film Production: From Seeing to Thinking to Making' tại Đại học Chulalongkorn (Bangkok, Thái Lan). Tham gia trực tiếp vào khâu lên kịch bản, quay chụp thực địa và dựng hậu kỳ."
     },
     "stars": 0,
     "forks": 0,
     "githubUrl": "",
-    "reportUrl": "",
-    "chart": [
-      20,
-      21,
-      23,
-      24,
-      26,
-      29,
-      31,
-      34
-    ],
+    "youtubeEmbedUrl": "https://www.youtube.com/embed/raQBn5GE2Pw",
     "techStack": [
-      {
-        "name": "Python",
-        "color": "text-yellow-400",
-        "bg": "bg-yellow-400/10"
-      },
-      {
-        "name": "Time-Series",
-        "color": "text-purple-400",
-        "bg": "bg-purple-400/10"
-      }
+      { "name": "Scriptwriting", "color": "text-amber-800", "bg": "bg-amber-800/10" },
+      { "name": "Video Production", "color": "text-teal-800", "bg": "bg-teal-800/10" },
+      { "name": "Visual Storytelling", "color": "text-stone-800", "bg": "bg-stone-800/10" }
     ]
   }
 ]
