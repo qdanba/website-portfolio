@@ -1,60 +1,41 @@
 [
   {
     "id": "hsk4-hskk-intermediate",
-    "title": {
+    "name": {
       "en": "HSK Level 4 (281/300) & HSKK Intermediate (75/100)",
       "vi": "Chứng chỉ Tiếng Trung HSK 4 (281/300) & HSKK Trung cấp (75/100)"
     },
-    "issuer": {
-      "en": "Center for Language Education and Cooperation (CLEC)",
-      "vi": "Trung tâm Hợp tác Giao lưu Ngôn ngữ giữa Trung Quốc và Nước ngoài (CLEC)"
-    },
-    "categoryKey": "language",
-    "date": {
-      "en": "June 28, 2026",
-      "vi": "28/06/2026"
-    },
-    "grade": {
-      "en": "281/300 (99th Percentile)",
-      "vi": "281/300 (Top 1%)"
-    },
+    "issuer": "Center for Language Education and Cooperation (CLEC)",
+    "category": "language",
+    "date": "June 28, 2026",
+    "grade": "281/300 (Top 1%)",
     "image": "/certificates/hsk4.jpg",
-    "verifyUrl": "",
-    "credentialId": "H42606074499",
+    "url": "/certificates/hsk4.jpg",
     "skills": {
       "en": [
         "Listening: 100/100 · Reading: 100/100 · Writing: 81/100",
-        "HSKK Intermediate Speaking: 75/100",
+        "HSKK Intermediate Speaking: 75/100 (ID: H42606074499)",
         "Business & Cross-Cultural Chinese Communication"
       ],
       "vi": [
         "Nghe: 100/100 · Đọc: 100/100 · Viết: 81/100",
-        "Khẩu ngữ HSKK Trung cấp: 75/100",
+        "Khẩu ngữ HSKK Trung cấp: 75/100 (Số hiệu: H42606074499)",
         "Giao tiếp Tiếng Trung Thương mại & Đa văn hóa"
       ]
     }
   },
   {
     "id": "chulalongkorn-exchange-2026",
-    "title": {
+    "name": {
       "en": "Beyond the Frame: Advertisement and the Production of Sight",
-      "vi": "Chứng nhận Trao đổi Quốc tế: Advertisement & Production of Sight"
+      "vi": "Trao đổi Quốc tế: Advertisement & Production of Sight"
     },
-    "issuer": {
-      "en": "CommMA · Faculty of Architecture, Chulalongkorn University (Thailand)",
-      "vi": "Khoa Kiến trúc (CommMA) · Đại học Chulalongkorn (Thái Lan)"
-    },
-    "categoryKey": "exchange",
-    "date": {
-      "en": "March 2–6, 2026",
-      "vi": "02/03 – 06/03/2026"
-    },
-    "grade": {
-      "en": "COMPLETED",
-      "vi": "HOÀN THÀNH"
-    },
+    "issuer": "CommMA · Chulalongkorn University (Thailand)",
+    "category": "exchange",
+    "date": "March 2–6, 2026",
+    "grade": "COMPLETED",
     "image": "/certificates/chulalongkorn.jpg",
-    "verifyUrl": "",
+    "url": "/certificates/chulalongkorn.jpg",
     "skills": {
       "en": [
         "Creative Advertising & Visual Storytelling",
@@ -70,71 +51,51 @@
   },
   {
     "id": "mos-associate",
-    "title": {
+    "name": {
       "en": "Microsoft Office Specialist (MOS) – Associate",
       "vi": "Chứng chỉ Tin học Văn phòng Quốc tế MOS – Associate"
     },
-    "issuer": {
-      "en": "Microsoft · Certiport",
-      "vi": "Microsoft · Certiport"
-    },
-    "categoryKey": "office-tools",
-    "date": {
-      "en": "September 8, 2024",
-      "vi": "08/09/2024"
-    },
-    "grade": {
-      "en": "CERTIFIED",
-      "vi": "ĐẠT CHỨNG CHỈ"
-    },
+    "issuer": "Microsoft · Certiport",
+    "category": "office-tools",
+    "date": "September 8, 2024",
+    "grade": "CERTIFIED",
     "image": "/certificates/mos-associate.jpg",
-    "verifyUrl": "https://verify.certiport.com",
-    "credentialId": "dmpX-uTMB",
+    "url": "https://verify.certiport.com",
     "skills": {
       "en": [
         "Microsoft Excel 2019 (Data Modeling & Formulas)",
-        "Microsoft PowerPoint 2019 (Executive Presentations)",
-        "Microsoft Word 2019 (Business Documentation)"
+        "Microsoft PowerPoint 2019 & Word 2019",
+        "Credential Verification ID: dmpX-uTMB"
       ],
       "vi": [
         "Microsoft Excel 2019 (Xử lý Dữ liệu & Hàm nâng cao)",
-        "Microsoft PowerPoint 2019 (Thiết kế Báo cáo Chuyên nghiệp)",
-        "Microsoft Word 2019 (Soạn thảo Tài liệu Kinh doanh)"
+        "Microsoft PowerPoint 2019 & Word 2019",
+        "Mã xác minh chứng chỉ: dmpX-uTMB"
       ]
     }
   },
   {
     "id": "ielts-academic",
-    "title": {
+    "name": {
       "en": "IELTS Academic – Overall Band 7.0 (CEFR C1)",
       "vi": "Chứng chỉ Tiếng Anh Quốc tế IELTS Academic – Band 7.0 (C1)"
     },
-    "issuer": {
-      "en": "British Council · IDP · Cambridge Assessment English",
-      "vi": "British Council · IDP · Cambridge Assessment English"
-    },
-    "categoryKey": "language",
-    "date": {
-      "en": "September 15, 2022",
-      "vi": "15/09/2022"
-    },
-    "grade": {
-      "en": "Band 7.0 (C1)",
-      "vi": "Band 7.0 (C1)"
-    },
+    "issuer": "British Council · IDP · Cambridge Assessment English",
+    "category": "language",
+    "date": "September 15, 2022",
+    "grade": "Band 7.0 (C1)",
     "image": "/certificates/ielts.jpg",
-    "verifyUrl": "",
-    "credentialId": "22VN015540DANT028A",
+    "url": "/certificates/ielts.jpg",
     "skills": {
       "en": [
         "Listening: 8.0 · Reading: 7.0 · Writing: 6.5 · Speaking: 6.0",
         "Professional English Reporting & Documentation",
-        "Academic & Business Research Comprehension"
+        "TRF Number: 22VN015540DANT028A"
       ],
       "vi": [
         "Nghe: 8.0 · Đọc: 7.0 · Viết: 6.5 · Nói: 6.0",
         "Đọc hiểu Tài liệu Chuyên ngành & Viết Báo cáo Tiếng Anh",
-        "Giao tiếp & Thuyết trình Môi trường Quốc tế"
+        "Số chứng nhận TRF: 22VN015540DANT028A"
       ]
     }
   }
