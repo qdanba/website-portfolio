@@ -63,7 +63,7 @@ function App() {
 
       <footer className="py-10 text-center border-t border-card-border mt-12">
         <p className="text-text-secondary text-sm">
-          © {new Date().getFullYear()} Nguyen Phuoc Bao Tri. {t.footer.rights}
+          © {new Date().getFullYear()} Dang Thi Diem Quynh. {t.footer.rights}
         </p>
       </footer>
 
